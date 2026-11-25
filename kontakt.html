@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forlaget Sumak – kontakt | Adil Erdem</title>
+<meta name="description" content="Kontakt Forlaget Sumak om bestillinger, presse, foredrag og forhandlere.">
+<link rel="icon" href="img/esme-cover.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="header"></div>
+<main id="indhold">
+  <section class="hero"><div class="wrap" style="grid-template-columns:1fr;padding:60px 20px">
+    <div><div class="kicker">Forlaget Sumak</div><h1>Om forlaget & kontakt</h1><p>Et uafhængigt dansk forlag grundlagt af forfatteren Adil Erdem.</p></div>
+  </div></section>
+
+  <section class="block"><div class="wrap cgrid">
+    <div>
+      <h2>Skriv til os</h2>
+      <form class="contact" data-demo="Tak for din henvendelse – vi vender tilbage hurtigst muligt.">
+        <label for="n">Navn</label><input id="n" required>
+        <label for="e">E-mail</label><input id="e" type="email" required>
+        <label for="s">Emne</label><select id="s"><option>Bestilling / ordre</option><option>Presse & anmeldereksemplarer</option><option>Foredrag & oplæsning</option><option>Boghandel / forhandler</option><option>Andet</option></select>
+        <label for="m">Besked</label><textarea id="m" rows="6" required></textarea>
+        <button class="btn" style="margin-top:18px">Send besked</button>
+      </form>
+    </div>
+    <div>
+      <div class="infobox"><h3>Forlaget Sumak</h3><p id="ci"></p></div>
+      <div class="infobox"><h3>Presse</h3><p>Pressefotos, forsider i høj opløsning og anmeldereksemplarer fås ved henvendelse.</p></div>
+      <div class="infobox"><h3>Levering & returnering</h3><p>Levering 1–2 hverdage. 30 dages returret. [Indsæt handelsbetingelser.]</p></div>
+    </div>
+  </div></section>
+
+  <section class="block reveal" style="padding-top:0"><div class="wrap">
+    <h2>Om Sumak</h2>
+    <p style="max-width:760px">Sumak er dannet for at give forfatteren fuld frihed over sine værker, fra manuskript til færdig bog. [Indsæt forlagets historie, navnets betydning og visioner for kommende udgivelser.]</p>
+  </div></section>
+</main>
+<div id="footer"></div>
+<script src="js/books.js"></script><script src="js/main.js"></script>
+<script>const F=SUMAK.forlag;document.getElementById("ci").innerHTML=`${F.adresse}<br>E-mail: <a href="mailto:${F.email}">${F.email}</a><br>Tlf.: ${F.telefon}<br><b>CVR-nr.: ${F.cvr}</b>`;</script>
+</body>
+</html>
