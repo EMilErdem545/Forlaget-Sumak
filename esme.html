@@ -88,7 +88,8 @@ document.querySelectorAll("[name=fmt]").forEach(r=>r.onchange=setP);setP();
 function q(d){const i=document.getElementById("qty");i.value=Math.max(1,(+i.value||1)+d)}
 function buy(){const f=book.formater[document.querySelector("[name=fmt]:checked").value];addToCart({titel:book.titel,format:f.navn,qty:+document.getElementById("qty").value||1})}
 document.querySelectorAll("[role=tab]").forEach(t=>t.onclick=()=>{document.querySelectorAll("[role=tab]").forEach(x=>{x.setAttribute("aria-selected",x===t);document.getElementById(x.dataset.t).hidden=x!==t})});
-document.getElementById("revlist").innerHTML=SUMAK.anmeldelser.map(r=>`<div class="infobox"><b style="font-family:var(--serif);color:var(--wine);font-size:1.2rem">${r.medie}</b> ${r.stjerner?'<span class="stars">'+"★".repeat(r.stjerner)+'</span>':''}<p style="font-family:var(--serif);font-style:italic;font-size:1.1rem">“${r.citat}”</p><small>— ${r.anmelder}</small></div>`).join("");
+document.getElementById("revlist").innerHTML=SUMAK.anmeldelser.map(r=>`'<div class="infobox">'+(r.billede?'<img src="'+r.billede+'" alt="" style="width:64px;float:left;margin:0 12px 6px 0;border-radius:4px">':'')+
+<b style="font-family:var(--serif);color:var(--wine);font-size:1.2rem">${r.medie}</b> ${r.stjerner?'<span class="stars">'+"★".repeat(r.stjerner)+'</span>':''}<p style="font-family:var(--serif);font-style:italic;font-size:1.1rem">“${r.citat}”</p><small>— ${r.anmelder}</small></div>`).join("");
 if(location.hash==="#uddrag")document.getElementById("uddrag").scrollIntoView();
 </script>
 </body>
